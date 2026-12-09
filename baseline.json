@@ -1,0 +1,4 @@
+{"schema":"cloud-evidence/v1","resources":[
+{"kind":"aws.s3","scope":"demo-account","id":"reports","settings":{"block_public_acls":true,"ignore_public_acls":true,"block_public_policy":true,"restrict_public_buckets":true}},
+{"kind":"azure.storage","scope":"demo-subscription","id":"archive","settings":{"allow_blob_public_access":true,"https_only":true,"minimum_tls":"TLS1_2"}}
+]}

@@ -1,0 +1,1 @@
+[{"kind":"aws.s3","scope":"demo-account","id":"reports","file":"s3.json"},{"kind":"azure.storage","scope":"demo-subscription","file":"storage.json"}]

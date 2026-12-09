@@ -1,0 +1,163 @@
+[
+  {
+    "kind": "aws.s3",
+    "scope": "demo-account",
+    "id": "reports",
+    "control": "block_public_acls",
+    "previous": "pass",
+    "current": "pass",
+    "change": "unchanged",
+    "before": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Enable BlockPublicAcls on the bucket."
+    },
+    "after": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Enable BlockPublicAcls on the bucket."
+    }
+  },
+  {
+    "kind": "aws.s3",
+    "scope": "demo-account",
+    "id": "reports",
+    "control": "block_public_policy",
+    "previous": "pass",
+    "current": "fail",
+    "change": "regressed",
+    "before": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Enable BlockPublicPolicy on the bucket."
+    },
+    "after": {
+      "status": "fail",
+      "observed": false,
+      "expected": true,
+      "severity": "high",
+      "action": "Enable BlockPublicPolicy on the bucket."
+    }
+  },
+  {
+    "kind": "aws.s3",
+    "scope": "demo-account",
+    "id": "reports",
+    "control": "ignore_public_acls",
+    "previous": "pass",
+    "current": "pass",
+    "change": "unchanged",
+    "before": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Enable IgnorePublicAcls on the bucket."
+    },
+    "after": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Enable IgnorePublicAcls on the bucket."
+    }
+  },
+  {
+    "kind": "aws.s3",
+    "scope": "demo-account",
+    "id": "reports",
+    "control": "restrict_public_buckets",
+    "previous": "pass",
+    "current": "pass",
+    "change": "unchanged",
+    "before": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Enable RestrictPublicBuckets on the bucket."
+    },
+    "after": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Enable RestrictPublicBuckets on the bucket."
+    }
+  },
+  {
+    "kind": "azure.storage",
+    "scope": "demo-subscription",
+    "id": "archive",
+    "control": "allow_blob_public_access",
+    "previous": "fail",
+    "current": "pass",
+    "change": "remediated",
+    "before": {
+      "status": "fail",
+      "observed": true,
+      "expected": false,
+      "severity": "high",
+      "action": "Disable anonymous blob access at the account."
+    },
+    "after": {
+      "status": "pass",
+      "observed": false,
+      "expected": false,
+      "severity": "high",
+      "action": "Disable anonymous blob access at the account."
+    }
+  },
+  {
+    "kind": "azure.storage",
+    "scope": "demo-subscription",
+    "id": "archive",
+    "control": "https_only",
+    "previous": "pass",
+    "current": "pass",
+    "change": "unchanged",
+    "before": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Require secure transfer on the storage account."
+    },
+    "after": {
+      "status": "pass",
+      "observed": true,
+      "expected": true,
+      "severity": "high",
+      "action": "Require secure transfer on the storage account."
+    }
+  },
+  {
+    "kind": "azure.storage",
+    "scope": "demo-subscription",
+    "id": "archive",
+    "control": "minimum_tls",
+    "previous": "pass",
+    "current": "unknown",
+    "change": "evidence changed",
+    "before": {
+      "status": "pass",
+      "observed": "TLS1_2",
+      "expected": "TLS1_2",
+      "severity": "medium",
+      "action": "Set the storage account minimum TLS version to TLS 1.2."
+    },
+    "after": {
+      "status": "unknown",
+      "observed": null,
+      "expected": "TLS1_2",
+      "severity": "medium",
+      "action": "Set the storage account minimum TLS version to TLS 1.2."
+    }
+  }
+]
